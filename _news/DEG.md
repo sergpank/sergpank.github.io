@@ -30,4 +30,6 @@ collection: news
 - Настоящая дата убийства Николая II - <https://www.youtube.com/shorts/0lTASAeA-YI/>
 - Где фото революции 1917 ? - <https://www.youtube.com/shorts/e12Uz1DQwj0/>
 - Отличе революции от госпереворота и Троцкий - <https://www.youtube.com/shorts/FgUBoiU5PDM/>
--  Юмор Сталина - <https://www.youtube.com/shorts/jwpOGO3V3oc/>
+- Юмор Сталина - <https://www.youtube.com/shorts/jwpOGO3V3oc/>
+- Почему развалился СССР - <https://youtube.com/shorts/SExzZuLowCA?si=w5xdjxsLtw0fF7BS/>
+- Как русским нужно себя вести - <https://www.youtube.com/shorts/D8HqTN_08Co/>
